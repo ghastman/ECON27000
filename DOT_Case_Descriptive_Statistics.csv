@@ -1,0 +1,11 @@
+"Statistic","Percent Under 21","Fatal Accidents per 1000"
+"Count",42,42
+"Minimum",8,0.039
+"1st Quartile",9.25,1.0175
+"Median",12,1.881
+"Mean",12.2619047619048,1.92240476190476
+"3rd Quartile",14.75,2.81075
+"Maximum",18,4.1
+"Standard Deviation",3.13173780020695,1.07098960527678
+"Range",10,4.061
+"Mode",8,NA
