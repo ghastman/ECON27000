@@ -1,0 +1,16 @@
+"Statistic","Value"
+"Observations",42
+"Intercept",-1.59741387885606
+"Intercept 95% CI Lower",-2.34858990746858
+"Intercept 95% CI Upper",-0.846237850243532
+"Slope",0.287053170702824
+"Slope 95% CI Lower",0.227654231177486
+"Slope 95% CI Upper",0.346452110228163
+"R-squared",0.704571340765369
+"Adjusted R-squared",0.697185624284503
+"Residual Standard Error",0.589350288075932
+"F Statistic",95.3964781332599
+"Regression Degrees of Freedom",1
+"Residual Degrees of Freedom",40
+"Model p Value",3.79357149920169e-12
+"Pearson Correlation",0.8393874795143
